@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/stor-ak/static/css/main.f52f1fa8.css",
+    "main.js": "/stor-ak/static/js/main.5bc2ed17.js",
+    "static/js/453.b9cd2e71.chunk.js": "/stor-ak/static/js/453.b9cd2e71.chunk.js",
+    "static/media/fontak.ttf": "/stor-ak/static/media/fontak.9bf109e97f6294c6fe2b.ttf",
+    "index.html": "/stor-ak/index.html",
+    "main.f52f1fa8.css.map": "/stor-ak/static/css/main.f52f1fa8.css.map",
+    "main.5bc2ed17.js.map": "/stor-ak/static/js/main.5bc2ed17.js.map",
+    "453.b9cd2e71.chunk.js.map": "/stor-ak/static/js/453.b9cd2e71.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f52f1fa8.css",
+    "static/js/main.5bc2ed17.js"
+  ]
+}
